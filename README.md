@@ -1,0 +1,1 @@
+# github-risk-scanner
